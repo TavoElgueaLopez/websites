@@ -1,10 +1,10 @@
 module github.com/dys2p/websites
 
-go 1.22.0
+go 1.25.0
 
 require (
 	github.com/dys2p/eco v0.0.0-20240506171624-44301f2921ab
-	golang.org/x/text v0.14.0
+	golang.org/x/text v0.39.0
 )
 
 require (
